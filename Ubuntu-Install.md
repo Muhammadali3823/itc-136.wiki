@@ -1,5 +1,14 @@
 How to Install Ubuntu on VM
 
-1. Download Ubuntu [Here](http://releases.ubuntu.com/16.04/)
-2. Open Ubuntu and let wizard run through its process
-3. Open Hyper V and create new machine with your name ![](http://imgur.com/a/6blaK) 
+1. Download Ubuntu [Here](http://releases.ubuntu.com/16.04/) 
+2.	Run vmware , you’ll see something like this:
+
+3.	Select “Create a New Virtual Machine”
+4.	Select “Installer disc image file” and browse to the Ubuntu iso 
+5.	Enter name, create username and password and hit next
+6.	Select the maximum disk size and type
+7.	This brings you to the confirmation page. Click “Customize Hardware”
+8.	In the hardware options section select the amount of memory you want the VM to use.  We used 20gigs
+9.	This brings you back to the confirmation page. Click Finish 
+10.	 Wait for install
+11. Enter Login and password at prompt
