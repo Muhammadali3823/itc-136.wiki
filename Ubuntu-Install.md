@@ -8,7 +8,7 @@ How to Install Ubuntu on VM
  
 5.	Configure Networking to EXT
 
-6.     Name your machine and choose the location![](https://github.com/Muhammadali3823/itc-136/blob/master/snip4.PNG?raw=true) 
+6.     Name your machine and choose the location! ![](https://github.com/Muhammadali3823/itc-136/blob/master/snip4.PNG?raw=true)
 
 7.     Choose install operating system, browse and select image file
 
