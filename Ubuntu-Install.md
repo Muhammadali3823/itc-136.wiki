@@ -5,3 +5,5 @@
 3. Select erase disk and continue
 
 4. Choose location and continue ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip3.PNG?raw=true)
+
+5. Select the keyboard layout and continue ![](https://github.com/Muhammadali3823/itc-136/blob/master/Capture.PNG?raw=true)
