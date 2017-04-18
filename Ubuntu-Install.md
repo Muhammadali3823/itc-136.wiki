@@ -12,3 +12,5 @@
 
 7. Click continue and twiddle your thumbs ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip5.PNG?raw=true)
 
+8. Your install is complete now restart your machine ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip6.PNG?raw=true)
+
