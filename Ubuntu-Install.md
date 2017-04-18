@@ -2,3 +2,6 @@
 
 2. Select download updates while installing Ubuntu and continue ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip2.PNG?raw=true)
 
+3. Select erase disk and continue
+
+4. Choose location and continue ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip3.PNG?raw=true)
