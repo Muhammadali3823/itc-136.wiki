@@ -1,0 +1,1 @@
+1. Double click on your new virtual machine and wait for it to load, it should bring you to a screen like this and choose English ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip1.PNG?raw=true)
