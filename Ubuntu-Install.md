@@ -4,7 +4,7 @@ How to Install Ubuntu on VM
 2.	Run vmware , you’ll see something like this:![](https://github.com/Muhammadali3823/itc-136/blob/master/screenshot1.PNG?raw=true)
 
 3.	Select “Create a New Virtual Machine” and name it ![](https://github.com/Muhammadali3823/itc-136/blob/master/snip2.PNG?raw=true)
-4.	Select the maximum disk size https://github.com/Muhammadali3823/itc-136/blob/master/snip3.PNG?raw=true
+4.	Select the maximum disk size ![](https://github.com/Muhammadali3823/itc-136/blob/master/snip3.PNG?raw=true)
  
 5.	Configure Networking to EXT
 
