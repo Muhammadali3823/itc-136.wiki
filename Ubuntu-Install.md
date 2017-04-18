@@ -3,7 +3,7 @@ How to Install Ubuntu on VM
 1. Download Ubuntu [Here](http://releases.ubuntu.com/16.04/) 
 2.	Run vmware , you’ll see something like this:![](https://github.com/Muhammadali3823/itc-136/blob/master/screenshot1.PNG?raw=true)
 
-3.	Select “Create a New Virtual Machine”
+3.	Select “Create a New Virtual Machine” and name it
 4.	Select “Installer disc image file” and browse to the Ubuntu iso 
 5.	Enter name, create username and password and hit next
 6.	Select the maximum disk size and type
