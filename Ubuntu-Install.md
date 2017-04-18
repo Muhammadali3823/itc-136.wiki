@@ -10,3 +10,5 @@
 
 6. Name your machine and give it a password ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip4.PNG?raw=true)
 
+7. Click continue and twiddle your thumbs ![](https://github.com/Muhammadali3823/itc-136/blob/master/usnip5.PNG?raw=true)
+
