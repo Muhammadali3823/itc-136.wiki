@@ -34,4 +34,8 @@ Open putty and enter the ip address in the correct field and click open
 
 ![](https://github.com/Muhammadali3823/itc-136/blob/master/curly8.PNG)
 
-Now you have connected, enter your username and password and you will be logged into the created virtual machine, or someone elses with their password and ip. 
+Now you have connected, enter your username and password and you will be logged into the created virtual machine, or someone elses with their password and ip.
+
+How to connect via the command line ( you need the user name@ip address)
+
+![](https://github.com/Muhammadali3823/itc-136/blob/master/sshclogin.PNG) 
