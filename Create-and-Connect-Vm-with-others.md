@@ -1,3 +1,9 @@
+First you will need to install ssh on your machine and do a quick modification to the code as listed below
+
+![](https://github.com/Muhammadali3823/itc-136/blob/master/configuresnap.PNG)
+
+
+
 ![](https://github.com/Muhammadali3823/itc-136/blob/master/curly1.PNG)
 
 Enter shell as root and type " adduser curly" and press enter
