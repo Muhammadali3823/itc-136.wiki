@@ -1,4 +1,4 @@
-create a new document on your Desktop, name it something.desktop
+
 
 [Desktop Entry]
 Version=0.1
@@ -10,4 +10,4 @@ Terminal=false
 Type=Application
 Categories=Utility;Application;
 
-this can be done in your homefolder and it will appear on your screen as a launcher
+This being put into a .desktop file and opened in vim with the above code and icon is where you paste the location of your photo for your icon to appear as. It will then execute stats in the /usr/local/bin/stats.
