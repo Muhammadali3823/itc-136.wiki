@@ -1,4 +1,6 @@
-# create a new document on your Desktop, name it something.desktop
+
+
+create a new document on your Desktop, name it something.desktop
 
 #[Desktop Entry]
 Version=1.0
